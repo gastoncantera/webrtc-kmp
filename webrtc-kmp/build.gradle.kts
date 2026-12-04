@@ -16,7 +16,7 @@ plugins {
 
 group = "com.shepeliev"
 
-version = providers.environmentVariable("VERSION").getOrElse("150.7871.08")
+version = providers.environmentVariable("VERSION").getOrElse("150.7871.09")
 
 kotlin {
     explicitApi()

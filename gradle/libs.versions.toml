@@ -11,8 +11,8 @@ androidx-test-rules = "1.7.0"
 accompanist-permision = "0.37.3"
 kermit = "2.2.0"
 kotlin-wrappers = "2026.10.4"
-webrtc-android-sdk = "150.7871.08"
-webrtc-ios-sdk = "150.7871.08"
+webrtc-android-sdk = "150.7871.09"
+webrtc-ios-sdk = "150.7871.09"
 
 #Android
 minSdk = "21"

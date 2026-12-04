@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/webrtc-sdk/Specs.git",
       "state" : {
-        "revision" : "7051268030e9f0e3094b4403dcbe7bef615ba027",
-        "version" : "150.7871.8"
+        "revision" : "60d4a7b8846476a6d586c48a37fb1d236af700f9",
+        "version" : "150.7871.9"
       }
     }
   ],

@@ -15,7 +15,7 @@ let package = Package(
   dependencies: [
     .package(
       url: "https://github.com/webrtc-sdk/Specs.git",
-      exact: "150.7871.08"
+      exact: "150.7871.09"
     )
   ],
   targets: [
